@@ -1,6 +1,6 @@
 ## Johannes Schulz — Freelance Fullstack Engineer
 
-I help teams build and ship fullstack products — frontend, backend, infrastructure, and AI integration.
+I help teams build and ship fullstack products — frontend, backend, infrastructure, and AI integration.  
 M.Sc. Machine Learning, University of Tübingen.
 
 **Selected work:**
